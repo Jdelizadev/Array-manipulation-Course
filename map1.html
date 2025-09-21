@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main id="app"></main>
+
+    <script>
+        const container = document.querySelector('#app')
+
+        const elements = [
+             {
+                name: 'Jaime',
+                email: 'llll'
+            },
+            {
+                name: 'Juan',
+                email: 'jjjjj'
+            }
+        ]
+
+        const items = elements.map(element => {
+            return `<h1>Name: ${element.name}, email: ${element.email} </h1>`
+        })
+        console.log(items)
+        container.innerHTML = items.join('')
+    </script>
+</body>
+</html>
